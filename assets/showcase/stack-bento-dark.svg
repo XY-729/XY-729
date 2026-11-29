@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="188" viewBox="0 0 920 188" role="img" aria-labelledby="stTitle">
+  <title id="stTitle">XY-729 Engineering Tech Stack Matrix</title>
+  <rect x="1" y="1" width="918" height="186" rx="16" fill="#0B0E14" stroke="#232D3F" stroke-width="1.5"/>
+
+  <g transform="translate(20, 20)">
+    <rect x="0" y="0" width="212" height="148" rx="12" fill="#131924" stroke="#232D3F" stroke-width="1"/>
+    <circle cx="18" cy="24" r="4" fill="#38BDF8"/>
+    <text x="30" y="28" font-size="12" font-weight="700" fill="#F1F5F9" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">系统与网络工程</text>
+    <text x="16" y="56" font-size="11.5" font-weight="600" fill="#38BDF8" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">C++17 / C++20 · Linux</text>
+    <text x="16" y="80" font-size="11" fill="#94A3B8" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">epoll · Muduo · Winsock</text>
+    <text x="16" y="102" font-size="11" fill="#94A3B8" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">Namespace · cgroup v2</text>
+    <text x="16" y="124" font-size="11" fill="#94A3B8" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">seccomp BPF · libcurl</text>
+
+    <rect x="222" y="0" width="212" height="148" rx="12" fill="#131924" stroke="#232D3F" stroke-width="1"/>
+    <circle cx="240" cy="24" r="4" fill="#A78BFA"/>
+    <text x="252" y="28" font-size="12" font-weight="700" fill="#F1F5F9" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">前端交互与跨端</text>
+    <text x="238" y="56" font-size="11.5" font-weight="600" fill="#A78BFA" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">TypeScript · React · Vue3</text>
+    <text x="238" y="80" font-size="11" fill="#94A3B8" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">Monaco Editor · Vite</text>
+    <text x="238" y="102" font-size="11" fill="#94A3B8" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">Cytoscape.js · Web Worker</text>
+    <text x="238" y="124" font-size="11" fill="#94A3B8" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">Electron · Capacitor · Qt</text>
+
+    <rect x="444" y="0" width="212" height="148" rx="12" fill="#131924" stroke="#232D3F" stroke-width="1"/>
+    <circle cx="462" cy="24" r="4" fill="#34D399"/>
+    <text x="474" y="28" font-size="12" font-weight="700" fill="#F1F5F9" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">后端服务与数据引擎</text>
+    <text x="460" y="56" font-size="11.5" font-weight="600" fill="#34D399" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">Python · FastAPI · NestJS</text>
+    <text x="460" y="80" font-size="11" fill="#94A3B8" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">LevelDB · RESP Protocol</text>
+    <text x="460" y="102" font-size="11" fill="#94A3B8" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">SQLite FTS5 · Tree-sitter</text>
+    <text x="460" y="124" font-size="11" fill="#94A3B8" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">PostgreSQL · Prisma · SSE</text>
+
+    <rect x="666" y="0" width="212" height="148" rx="12" fill="#131924" stroke="#232D3F" stroke-width="1"/>
+    <circle cx="684" cy="24" r="4" fill="#FBBF24"/>
+    <text x="696" y="28" font-size="12" font-weight="700" fill="#F1F5F9" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">质量保障与可观测</text>
+    <text x="682" y="56" font-size="11.5" font-weight="600" fill="#FBBF24" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">CMake · CTest · Vitest</text>
+    <text x="682" y="80" font-size="11" fill="#94A3B8" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">ASan / UBSan · GTest</text>
+    <text x="682" y="102" font-size="11" fill="#94A3B8" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">Prometheus · JSON Schema</text>
+    <text x="682" y="124" font-size="11" fill="#94A3B8" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">GitHub Actions · UI Audit</text>
+  </g>
+</svg>

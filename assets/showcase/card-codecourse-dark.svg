@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="242" viewBox="0 0 920 242" role="img" aria-labelledby="ccTitle">
+  <title id="ccTitle">01 CodeCourse · AI Source Reading &amp; Learning Workspace</title>
+  <defs>
+    <linearGradient id="ccBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#131924"/>
+      <stop offset="100%" stop-color="#0B0E14"/>
+    </linearGradient>
+    <style>
+      .nodePulse { animation: np 2.8s ease-in-out infinite; }
+      .edgeFlow { stroke-dasharray: 4 5; animation: ef 3s linear infinite; }
+      @keyframes np { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+      @keyframes ef { to { stroke-dashoffset: -36; } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="918" height="240" rx="16" fill="url(#ccBg)" stroke="#232D3F" stroke-width="1.5"/>
+  <rect x="1" y="1" width="6" height="240" rx="3" fill="#A78BFA"/>
+
+  <!-- Left Content (strictly x=32..546, right panel starts at x=568) -->
+  <text x="32" y="36" font-size="11" font-weight="700" fill="#A78BFA" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">01 // FLAGSHIP · AI LEARNING WORKBENCH · v0.4.11</text>
+  <rect x="392" y="19" width="152" height="24" rx="12" fill="#182234" stroke="#293852" stroke-width="1"/>
+  <text x="468" y="35" font-size="10.5" font-weight="600" fill="#A78BFA" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" text-anchor="middle">Windows + Android</text>
+
+  <text x="32" y="74" font-size="30" font-weight="700" fill="#F1F5F9" font-family="Georgia,'Times New Roman','Songti SC',serif">CodeCourse</text>
+  <text x="32" y="102" font-size="13.5" font-weight="600" fill="#F1F5F9" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">面向源码理解与持续学习的本地优先 AI 工作区</text>
+  <text x="32" y="124" font-size="12" fill="#94A3B8" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">整合仓库双引擎检索、VS Code 式递归分屏阅读与分章课程生成，</text>
+  <text x="32" y="143" font-size="12" fill="#94A3B8" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">支持上下文流式追问、动态术语锚点与 Web Worker 知识图谱沉淀。</text>
+
+  <!-- 4 Metric Chips (total width = 512px -> ends at x=544) -->
+  <g transform="translate(32, 160)">
+    <rect x="0" y="0" width="120" height="58" rx="10" fill="#0E131C" stroke="#232D3F" stroke-width="1"/>
+    <text x="12" y="24" font-size="16" font-weight="700" fill="#A78BFA" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">29 组</text>
+    <text x="12" y="44" font-size="10.5" fill="#94A3B8" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">构建期校验界面</text>
+
+    <rect x="130" y="0" width="124" height="58" rx="10" fill="#0E131C" stroke="#232D3F" stroke-width="1"/>
+    <text x="142" y="24" font-size="16" font-weight="700" fill="#38BDF8" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">Dual RAG</text>
+    <text x="142" y="44" font-size="10.5" fill="#94A3B8" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">FTS5 + Tree-sitter</text>
+
+    <rect x="264" y="0" width="122" height="58" rx="10" fill="#0E131C" stroke="#232D3F" stroke-width="1"/>
+    <text x="276" y="24" font-size="16" font-weight="700" fill="#34D399" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">Worker</text>
+    <text x="276" y="44" font-size="10.5" fill="#94A3B8" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">离屏力导向图谱</text>
+
+    <rect x="396" y="0" width="116" height="58" rx="10" fill="#0E131C" stroke="#232D3F" stroke-width="1"/>
+    <text x="408" y="24" font-size="16" font-weight="700" fill="#FBBF24" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">8 手势</text>
+    <text x="408" y="44" font-size="10.5" fill="#94A3B8" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">递归拖拽分屏</text>
+  </g>
+
+  <!-- Right Visual: Recursive Split Workbench + Knowledge Graph -->
+  <g transform="translate(568, 25)">
+    <rect x="0" y="0" width="328" height="192" rx="12" fill="#0E131C" stroke="#33435E" stroke-width="1.2"/>
+    <rect x="0" y="0" width="328" height="26" rx="12" fill="#171F2E"/>
+    <rect x="0" y="14" width="328" height="12" fill="#171F2E"/>
+    <circle cx="14" cy="13" r="3.5" fill="#A78BFA"/>
+    <text x="26" y="16.5" font-size="10" fill="#94A3B8" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">Split Workbench · Monaco + Graph</text>
+
+    <rect x="10" y="34" width="148" height="148" rx="7" fill="#131924" stroke="#232D3F" stroke-width="1"/>
+    <text x="18" y="50" font-size="9.5" fill="#38BDF8" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">index_service.py:142</text>
+    <rect x="18" y="58" width="96" height="5" rx="2.5" fill="#A78BFA" opacity="0.55"/>
+    <rect x="18" y="69" width="122" height="5" rx="2.5" fill="#33435E"/>
+    <rect x="26" y="80" width="108" height="5" rx="2.5" fill="#33435E"/>
+    <rect x="26" y="91" width="84" height="5" rx="2.5" fill="#38BDF8" opacity="0.5"/>
+    <line x1="18" y1="108" x2="148" y2="108" stroke="#232D3F" stroke-width="1"/>
+    <text x="18" y="124" font-size="9.5" fill="#34D399" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">AI 流式问答 · 引用溯源</text>
+    <rect x="18" y="132" width="126" height="38" rx="5" fill="#171F2E"/>
+    <text x="24" y="147" font-size="9" fill="#94A3B8" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">调用链已关联至知识子树</text>
+    <text x="24" y="162" font-size="9" fill="#A78BFA" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">-&gt; Compact ID #k19</text>
+
+    <rect x="166" y="34" width="152" height="148" rx="7" fill="#131924" stroke="#232D3F" stroke-width="1"/>
+    <text x="176" y="50" font-size="9.5" fill="#64748B" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">Cytoscape Worker</text>
+    <line x1="210" y1="86" x2="268" y2="76" stroke="#A78BFA" stroke-width="1.5" class="edgeFlow"/>
+    <line x1="210" y1="86" x2="238" y2="132" stroke="#38BDF8" stroke-width="1.5" class="edgeFlow"/>
+    <line x1="268" y1="76" x2="288" y2="128" stroke="#34D399" stroke-width="1.5" class="edgeFlow"/>
+    <line x1="238" y1="132" x2="192" y2="148" stroke="#33435E" stroke-width="1.2"/>
+
+    <circle cx="210" cy="86" r="11" fill="#A78BFA" class="nodePulse"/>
+    <text x="210" y="89.5" font-size="8" font-weight="700" fill="#FFFFFF" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" text-anchor="middle">RAG</text>
+    <circle cx="268" cy="76" r="9" fill="#38BDF8"/>
+    <text x="268" y="79" font-size="7.5" font-weight="700" fill="#FFFFFF" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" text-anchor="middle">AST</text>
+    <circle cx="238" cy="132" r="10" fill="#34D399"/>
+    <text x="238" y="135" font-size="7.5" font-weight="700" fill="#FFFFFF" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" text-anchor="middle">Ch1</text>
+    <circle cx="288" cy="128" r="7.5" fill="#FBBF24"/>
+    <circle cx="192" cy="148" r="7" fill="#FB7185"/>
+    <text x="176" y="172" font-size="8.5" fill="#64748B" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">60fps Non-blocking UI</text>
+  </g>
+</svg>

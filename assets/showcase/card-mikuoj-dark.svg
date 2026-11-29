@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="242" viewBox="0 0 920 242" role="img" aria-labelledby="ojTitle">
+  <title id="ojTitle">03 mikuOJ · Multi-Language Linux Sandboxed Judge</title>
+  <defs>
+    <linearGradient id="ojBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#131924"/>
+      <stop offset="100%" stop-color="#0B0E14"/>
+    </linearGradient>
+    <style>
+      .gateFlow { stroke-dasharray: 4 4; animation: gf 2.5s linear infinite; }
+      @keyframes gf { to { stroke-dashoffset: -32; } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="918" height="240" rx="16" fill="url(#ojBg)" stroke="#232D3F" stroke-width="1.5"/>
+  <rect x="1" y="1" width="6" height="240" rx="3" fill="#FB7185"/>
+
+  <!-- Left Content -->
+  <text x="32" y="36" font-size="11" font-weight="700" fill="#FB7185" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">03 // KERNEL SANDBOX &amp; JUDGE · C++20</text>
+  <rect x="376" y="19" width="168" height="24" rx="12" fill="#182234" stroke="#293852" stroke-width="1"/>
+  <text x="460" y="35" font-size="10.5" font-weight="600" fill="#FB7185" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" text-anchor="middle">NJUPT-SAST · Sandbox</text>
+
+  <text x="32" y="74" font-size="30" font-weight="700" fill="#F1F5F9" font-family="Georgia,'Times New Roman','Songti SC',serif">mikuOJ</text>
+  <text x="32" y="102" font-size="13.5" font-weight="600" fill="#F1F5F9" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">基于四层 Linux 内核隔离的单机多语言安全竞赛判题系统</text>
+  <text x="32" y="124" font-size="12" fill="#94A3B8" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">通过父子进程同步管道严格锁定生命周期，确保 cgroup v2 限制</text>
+  <text x="32" y="143" font-size="12" fill="#94A3B8" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">与运行时按名解析的四级 seccomp 白名单先于 execve 零竞态生效。</text>
+
+  <!-- 4 Metric Chips -->
+  <g transform="translate(32, 160)">
+    <rect x="0" y="0" width="120" height="58" rx="10" fill="#0E131C" stroke="#232D3F" stroke-width="1"/>
+    <text x="12" y="24" font-size="16" font-weight="700" fill="#FB7185" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">4 层隔离</text>
+    <text x="12" y="44" font-size="10.5" fill="#94A3B8" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">NS+cgroup+BPF</text>
+
+    <rect x="130" y="0" width="122" height="58" rx="10" fill="#0E131C" stroke="#232D3F" stroke-width="1"/>
+    <text x="142" y="24" font-size="16" font-weight="700" fill="#FBBF24" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">6 种语言</text>
+    <text x="142" y="44" font-size="10.5" fill="#94A3B8" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">C/C++/Py/Go/Rs等</text>
+
+    <rect x="262" y="0" width="122" height="58" rx="10" fill="#0E131C" stroke="#232D3F" stroke-width="1"/>
+    <text x="274" y="24" font-size="16" font-weight="700" fill="#34D399" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">9 类判决</text>
+    <text x="274" y="44" font-size="10.5" fill="#94A3B8" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">含 SIGSYS (SV)</text>
+
+    <rect x="394" y="0" width="118" height="58" rx="10" fill="#0E131C" stroke="#232D3F" stroke-width="1"/>
+    <text x="406" y="24" font-size="16" font-weight="700" fill="#38BDF8" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">4 档 BPF</text>
+    <text x="406" y="44" font-size="10.5" fill="#94A3B8" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">x86_64 / ARM64</text>
+  </g>
+
+  <!-- Right Visual: 4-Layer Kernel Defense Stack (clean right-aligned flow indicator) -->
+  <g transform="translate(568, 25)">
+    <rect x="0" y="0" width="328" height="192" rx="12" fill="#0E131C" stroke="#33435E" stroke-width="1.2"/>
+    <text x="16" y="24" font-size="10.5" font-weight="700" fill="#F1F5F9" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">LINUX-NS SANDBOX LIFECYCLE</text>
+    <line x1="16" y1="34" x2="312" y2="34" stroke="#232D3F" stroke-width="1"/>
+
+    <rect x="16" y="44" width="276" height="28" rx="6" fill="#131924" stroke="#232D3F" stroke-width="1"/>
+    <text x="26" y="62" font-size="9.8" font-weight="600" fill="#38BDF8" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">L1  clone(5 NS) + pivot_root(/box)</text>
+
+    <rect x="16" y="78" width="276" height="28" rx="6" fill="#131924" stroke="#232D3F" stroke-width="1"/>
+    <text x="26" y="96" font-size="9.8" font-weight="600" fill="#FBBF24" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">L2  Barrier Pipe -&gt; cgroup v2</text>
+
+    <rect x="16" y="112" width="276" height="28" rx="6" fill="#131924" stroke="#232D3F" stroke-width="1"/>
+    <text x="26" y="130" font-size="9.8" font-weight="600" fill="#A78BFA" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">L3  setresuid(nobody) + rlimit</text>
+
+    <rect x="16" y="146" width="276" height="32" rx="6" fill="#171F2E" stroke="#FB7185" stroke-width="1.2"/>
+    <text x="26" y="166" font-size="9.8" font-weight="700" fill="#FB7185" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">L4  seccomp BPF -&gt; execve()</text>
+
+    <!-- Flow rail in dedicated right gutter x=304 -->
+    <line x1="304" y1="54" x2="304" y2="168" stroke="#34D399" stroke-width="2" class="gateFlow"/>
+    <circle cx="304" cy="58" r="3" fill="#38BDF8"/>
+    <circle cx="304" cy="92" r="3" fill="#FBBF24"/>
+    <circle cx="304" cy="126" r="3" fill="#A78BFA"/>
+    <circle cx="304" cy="162" r="3.5" fill="#FB7185"/>
+  </g>
+</svg>

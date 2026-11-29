@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="242" viewBox="0 0 920 242" role="img" aria-labelledby="pxTitle">
+  <title id="pxTitle">04 cpp-proxy · Linux C++17 HTTP &amp; SSE Reverse Proxy</title>
+  <defs>
+    <linearGradient id="pxBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <style>
+      .sseFlow { stroke-dasharray: 6 6; animation: sf 2.2s linear infinite; }
+      @keyframes sf { to { stroke-dashoffset: -48; } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="918" height="240" rx="16" fill="url(#pxBg)" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="1" y="1" width="6" height="240" rx="3" fill="#0284C7"/>
+
+  <!-- Left Content -->
+  <text x="32" y="36" font-size="11" font-weight="700" fill="#0284C7" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">04 // NETWORKING &amp; LLM GATEWAY · C++17</text>
+  <rect x="376" y="19" width="168" height="24" rx="12" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="460" y="35" font-size="10.5" font-weight="600" fill="#0284C7" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" text-anchor="middle">SSE Stream · Failover</text>
+
+  <text x="32" y="74" font-size="30" font-weight="700" fill="#0F172A" font-family="Georgia,'Times New Roman','Songti SC',serif">cpp-proxy</text>
+  <text x="32" y="102" font-size="13.5" font-weight="600" fill="#0F172A" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">面向 DeepSeek 流式推理与多后端调度的 C++17 反向代理</text>
+  <text x="32" y="124" font-size="12" fill="#334155" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">实现零缓冲 Chunked SSE 首帧直通透传、多上游轮询与写前故障切换，</text>
+  <text x="32" y="143" font-size="12" fill="#334155" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">提供分级读写超时、TLS 强校验、Prometheus 指标与 epoll 示例。</text>
+
+  <!-- 4 Metric Chips -->
+  <g transform="translate(32, 160)">
+    <rect x="0" y="0" width="124" height="58" rx="10" fill="#F4F7FB" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="12" y="24" font-size="16" font-weight="700" fill="#0284C7" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">77.9/s</text>
+    <text x="12" y="44" font-size="10.5" fill="#334155" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">4 线程吞吐 (4.0x)</text>
+
+    <rect x="134" y="0" width="124" height="58" rx="10" fill="#F4F7FB" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="146" y="24" font-size="16" font-weight="700" fill="#059669" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">-74.8%</text>
+    <text x="146" y="44" font-size="10.5" fill="#334155" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">P95 409-&gt;103ms</text>
+
+    <rect x="268" y="0" width="120" height="58" rx="10" fill="#F4F7FB" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="280" y="24" font-size="16" font-weight="700" fill="#7C3AED" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">Chunked</text>
+    <text x="280" y="44" font-size="10.5" fill="#334155" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">首帧直通 SSE 流</text>
+
+    <rect x="398" y="0" width="114" height="58" rx="10" fill="#F4F7FB" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="410" y="24" font-size="16" font-weight="700" fill="#D97706" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">5 指标</text>
+    <text x="410" y="44" font-size="10.5" fill="#334155" font-family="'Plus Jakarta Sans','Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">Prometheus 暴露</text>
+  </g>
+
+  <!-- Right Visual -->
+  <g transform="translate(568, 25)">
+    <rect x="0" y="0" width="328" height="192" rx="12" fill="#F4F7FB" stroke="#94A3B8" stroke-width="1.2"/>
+    <text x="16" y="24" font-size="10.5" font-weight="700" fill="#0F172A" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">STREAM TOPOLOGY &amp; 4-THREAD SCALING</text>
+    <line x1="16" y1="34" x2="312" y2="34" stroke="#CBD5E1" stroke-width="1"/>
+
+    <rect x="16" y="48" width="74" height="44" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="53" y="67" font-size="9.5" font-weight="700" fill="#0F172A" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" text-anchor="middle">Client</text>
+    <text x="53" y="81" font-size="8.5" fill="#64748B" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" text-anchor="middle">curl -N</text>
+
+    <line x1="90" y1="70" x2="124" y2="70" stroke="#0284C7" stroke-width="2" class="sseFlow"/>
+
+    <rect x="124" y="44" width="84" height="52" rx="8" fill="#EEF2F8" stroke="#0284C7" stroke-width="1.2"/>
+    <text x="166" y="66" font-size="10" font-weight="700" fill="#0284C7" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" text-anchor="middle">cpp_proxy</text>
+    <text x="166" y="82" font-size="8.5" fill="#334155" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" text-anchor="middle">:8080 · 4W</text>
+
+    <line x1="208" y1="58" x2="238" y2="54" stroke="#7C3AED" stroke-width="1.8" class="sseFlow"/>
+    <line x1="208" y1="82" x2="238" y2="86" stroke="#059669" stroke-width="1.8" class="sseFlow"/>
+
+    <rect x="238" y="42" width="74" height="24" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="275" y="57.5" font-size="8.5" font-weight="600" fill="#7C3AED" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" text-anchor="middle">DeepSeek</text>
+
+    <rect x="238" y="72" width="74" height="24" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="275" y="87.5" font-size="8.5" font-weight="600" fill="#059669" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" text-anchor="middle">:9000/:9001</text>
+
+    <text x="16" y="122" font-size="9.5" fill="#334155" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">1 Worker (8 Clients):  19.58 req/s · P95 409ms</text>
+    <rect x="16" y="128" width="296" height="9" rx="4.5" fill="#E2E8F0"/>
+    <rect x="16" y="128" width="74" height="9" rx="4.5" fill="#64748B"/>
+
+    <text x="16" y="156" font-size="9.5" font-weight="700" fill="#0284C7" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">4 Workers (8 Clients): 77.87 req/s · P95 103ms</text>
+    <rect x="16" y="162" width="296" height="10" rx="5" fill="#E2E8F0"/>
+    <rect x="16" y="162" width="296" height="10" rx="5" fill="#0284C7"/>
+  </g>
+</svg>
